@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset='UTF-8'>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+		<title>FCIAS &#8211; UABC</title>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="FCIAS - UABC &raquo; Feed" href="https://fcias.uabc.edu.mx/feed/" />
+<link rel="alternate" type="application/rss+xml" title="FCIAS - UABC &raquo; RSS de los comentarios" href="https://fcias.uabc.edu.mx/comments/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/fcias.uabc.edu.mx\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.3"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://fcias.uabc.edu.mx/wp-includes/css/dist/block-library/style.min.css?ver=6.8.3' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='wp-job-openings-blocks-style-inline-css' type='text/css'>
+.wp-block-create-block-wjo-block{background-color:#21759b;border:1px dotted red;color:#fff;padding:2px}.awsm-b-row{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;display:flexbox;-webkit-flex-flow:row wrap;margin:0 -15px;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-ms-flex-flow:row wrap;flex-flow:row wrap}.awsm-b-row,.awsm-b-row *,.awsm-b-row :after,.awsm-b-row :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-grid-item{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;float:left;padding:0 15px!important;width:33.333%;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column}.awsm-b-grid-col-4 .awsm-b-grid-item{width:25%}.awsm-b-grid-col-2 .awsm-b-grid-item{width:50%}.awsm-b-grid-col .awsm-b-grid-item{width:100%}.awsm-b-job-hide{display:none!important}.awsm-job-show{display:block!important}.awsm-b-job-item{background:#fff;font-size:14px;padding:20px}a.awsm-b-job-item{text-decoration:none!important}.awsm-b-grid-item .awsm-b-job-item{border:1px solid #dddfe3;border-radius:2px;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;margin-bottom:30px;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column;-webkit-box-flex:1;-ms-flex-positive:1;flex-grow:1;-webkit-flex-grow:1;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-b-grid-item .awsm-b-job-item:focus,.awsm-b-grid-item .awsm-b-job-item:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-grid-item .awsm-job-featured-image{margin-bottom:14px}.awsm-b-job-item h2.awsm-b-job-post-title{font-size:18px;margin:0 0 15px;text-align:left}.awsm-b-job-item h2.awsm-b-job-post-title a{font-size:18px}.awsm-b-grid-item .awsm-job-info{margin-bottom:10px;min-height:83px}.awsm-b-grid-item .awsm-job-info p{margin:0 0 8px}.awsm-b-job-wrap:after{clear:both;content:"";display:table}.awsm-b-filter-wrap,.awsm-b-filter-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-filter-wrap{margin:0 -10px 20px}.awsm-b-filter-wrap form{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap}.awsm-b-filter-wrap .awsm-b-filter-items{display:none}.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-item-search,.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-items,.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-toggle{border:1px solid #ccc;border-radius:4px;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-flow:wrap;-ms-flex-flow:wrap;flex-flow:wrap;margin:0 10px 10px;outline:none!important;padding:12px;width:46px}.awsm-b-filter-toggle.awsm-on{background:#ccc}.awsm-b-filter-toggle svg{height:20px;width:20px}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle{width:100%;-webkit-box-align:center;-webkit-align-items:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;-ms-flex-pack:justify;justify-content:space-between;text-decoration:none}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle svg{height:22px;width:22px}@media(min-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{display:-webkit-box!important;display:-webkit-flex!important;display:-ms-flexbox!important;display:flex!important;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;width:calc(100% - 250px)}.awsm-b-filter-toggle{display:none}.awsm-b-filter-item-search{width:250px}}.awsm-b-filter-wrap .awsm-b-filter-item{padding:0 10px 10px}.awsm-b-filter-item-search{padding:0 10px 10px;position:relative}@media(max-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-item-search{width:calc(100% - 66px)}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-selectric-wrapper{min-width:100%}}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-b-job-form-control{min-height:48px;padding-right:58px}.awsm-b-filter-item-search .awsm-b-job-form-control{min-height:48px;padding-right:48px}.awsm-b-filter-item-search-in{position:relative}.awsm-b-filter-item-search .awsm-b-job-search-icon-wrapper{color:#ccc;cursor:pointer;font-size:16px;height:100%;line-height:48px;position:absolute;right:0;text-align:center;top:0;width:48px}.awsm-b-jobs-none-container{padding:25px}.awsm-b-jobs-none-container p{margin:0;padding:5px}.awsm-b-row .awsm-b-jobs-pagination{padding:0 15px;width:100%}.awsm-b-jobs-pagination{float:left;width:100%}.awsm-b-load-more-main a.awsm-b-load-more,.awsm-load-more-classic a.page-numbers{background:#fff;border:1px solid #dddfe3;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:block;margin:0!important;outline:none!important;padding:20px;text-align:center;text-decoration:none!important;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-load-more-classic a.page-numbers,.awsm-load-more-classic span.page-numbers{font-size:90%;padding:5px 10px}.awsm-load-more-classic{text-align:center}.awsm-b-load-more-main a.awsm-load-more:focus,.awsm-b-load-more-main a.awsm-load-more:hover,.awsm-load-more-classic a.page-numbers:focus,.awsm-load-more-classic a.page-numbers:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-jobs-pagination.awsm-load-more-classic ul{list-style:none;margin:0;padding:0}.awsm-b-jobs-pagination.awsm-load-more-classic ul li{display:inline-block}.awsm-b-lists{border:1px solid #ededed}.awsm-b-list-item{width:100%}.awsm-b-list-item h2.awsm-job-b-post-title{margin-bottom:0}.awsm-b-list-item .awsm-job-featured-image{float:left;margin-right:10px}.awsm-b-list-item .awsm-job-featured-image img{height:50px;width:50px}.awsm-b-list-item .awsm-b-job-item{border-bottom:1px solid rgba(0,0,0,.13)}.awsm-b-list-item .awsm-b-job-item:after{clear:both;content:"";display:table}.awsm-b-list-left-col{float:left;width:50%}.awsm-b-list-right-col{float:left;text-align:right;width:50%}.awsm-b-list-item .awsm-job-specification-wrapper{display:inline-block;vertical-align:middle}.awsm-b-list-item .awsm-job-specification-item{display:inline-block;margin:0 15px 0 0;vertical-align:middle}a.awsm-b-job-item .awsm-job-specification-item{color:#4c4c4c}.awsm-b-list-item .awsm-job-more-container{display:inline-block;vertical-align:middle}.awsm-job-more-container .awsm-job-more span:before{content:"→"}.awsm-b-lists .awsm-b-jobs-pagination{margin-top:30px}.awsm-job-specification-item>[class^=awsm-job-icon-]{margin-right:6px}.awsm-job-specification-term:after{content:", "}.awsm-job-specification-term:last-child:after{content:""}.awsm-job-single-wrap,.awsm-job-single-wrap *,.awsm-job-single-wrap :after,.awsm-job-single-wrap :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-job-single-wrap{margin-bottom:1.3em}.awsm-job-single-wrap:after{clear:both;content:"";display:table}.awsm-job-content{padding-bottom:32px}.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{float:left;padding-right:15px;width:55%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{float:left;padding-left:15px;width:45%}.awsm-job-head,.awsm_job_spec_above_content{margin-bottom:20px}.awsm-job-head h1{margin:0 0 20px}.awsm-job-list-info span{margin-right:10px}.awsm-job-single-wrap .awsm-job-expiration-label{font-weight:700}.awsm-job-form-inner{background:#fff;border:1px solid #dddfe3;padding:35px}.awsm-job-form-inner h2{margin:0 0 30px}.awsm-job-form-group{margin-bottom:20px}.awsm-job-form-group input[type=checkbox],.awsm-job-form-group input[type=radio]{margin-right:5px}.awsm-job-form-group label{display:block;margin-bottom:10px}.awsm-job-form-options-container label,.awsm-job-inline-group label{display:inline;font-weight:400}.awsm-b-job-form-control{display:block;width:100%}.awsm-job-form-options-container span{display:inline-block;margin-bottom:10px;margin-left:10px}.awsm-job-submit{background:#0195ff;border:1px solid #0195ff;color:#fff;padding:10px 30px}.awsm-job-submit:focus,.awsm-job-submit:hover{background:rgba(0,0,0,0);color:#0195ff}.awsm-job-form-error{color:#db4c4c;font-weight:500}.awsm-b-job-form-control.awsm-job-form-error,.awsm-b-job-form-control.awsm-job-form-error:focus{border:1px solid #db4c4c}.awsm-error-message,.awsm-success-message{padding:12px 25px}.awsm-error-message p:empty,.awsm-success-message p:empty{display:none}.awsm-error-message p,.awsm-success-message p{margin:0!important;padding:0!important}.awsm-success-message{border:1px solid #1ea508}.awsm-error-message{border:1px solid #db4c4c}ul.awsm-error-message li{line-height:1.8em;margin-left:1.2em}.awsm-expired-message{padding:25px}.awsm-expired-message p{margin:1em 0}.awsm-job-container{margin:0 auto;max-width:1170px;padding:50px 0;width:100%}.awsm-jobs-loading{position:relative}.awsm-b-job-listings:after{content:"";height:100%;left:0;opacity:0;position:absolute;top:0;-webkit-transition:all .3s ease;transition:all .3s ease;visibility:hidden;width:100%}.awsm-b-job-listings.awsm-jobs-loading:after{opacity:1;visibility:visible}.awsm-b-sr-only{height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;clip:rect(0,0,0,0);border:0}@media(max-width:1024px){.awsm-b-grid-col-4 .awsm-b-grid-item{width:33.333%}}@media(max-width:992px){.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{padding-right:0;width:100%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{padding-left:0;width:100%}}@media(max-width:768px){.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:50%}.awsm-b-list-left-col{padding-bottom:10px;width:100%}.awsm-b-list-right-col{text-align:left;width:100%}}@media(max-width:648px){.awsm-b-grid-col-2 .awsm-b-grid-item,.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:100%}.awsm-b-list-item .awsm-job-specification-wrapper{display:block;float:none;padding-bottom:5px}.awsm-b-list-item .awsm-job-more-container{display:block;float:none}}.awsm-job-form-plugin-style .awsm-b-job-form-control{border:1px solid #ccc;border-radius:4px;color:#060606;display:block;font:inherit;line-height:1;min-height:46px;padding:8px 15px;-webkit-transition:all .3s ease;transition:all .3s ease;width:100%}.awsm-job-form-plugin-style .awsm-b-job-form-control:focus{border-color:#060606;-webkit-box-shadow:none;box-shadow:none;outline:none}.awsm-job-form-plugin-style .awsm-b-job-form-control.awsm-job-form-error{border-color:#db4c4c}.awsm-job-form-plugin-style textarea.awsm-b-job-form-control{min-height:80px}.awsm-job-form-plugin-style .awsm-application-submit-btn,.awsm-job-form-plugin-style .awsm-jobs-primary-button{background:#060606;border-radius:45px;color:#fff;padding:16px 32px;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-job-form-plugin-style .awsm-application-submit-btn:focus,.awsm-job-form-plugin-style .awsm-application-submit-btn:hover,.awsm-job-form-plugin-style .awsm-jobs-primary-button:focus,.awsm-job-form-plugin-style .awsm-jobs-primary-button:hover{background:#060606;color:#fff;outline:none}.awsm-job-form-plugin-style .awsm-jobs-primary-button{cursor:pointer}.awsm-job-form-plugin-style .awsm-jobs-primary-button:disabled{opacity:.5;pointer-events:none}.awsm-job-form-plugin-style .awsm-selectric{border-color:#ccc;border-radius:4px;-webkit-box-shadow:none;box-shadow:none}.awsm-job-form-plugin-style .awsm-selectric-open .awsm-selectric{border-color:#060606}.awsm-job-form-plugin-style .awsm-selectric .label{margin-left:15px}.awsm-jobs-is-block-theme .site-branding{padding:0 2.1rem}.awsm-jobs-is-block-theme .site-content{padding:0 2.1rem 3rem}.awsm-jobs-is-block-theme .site-title{margin-bottom:0}.awsm-b-job-wrap,.awsm-b-job-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}
+
+</style>
+<link rel='stylesheet' id='awsm-jobs-general-css' href='https://fcias.uabc.edu.mx/wp-content/plugins/wp-job-openings/assets/css/general.min.css?ver=3.5.4' type='text/css' media='all' />
+<link rel='stylesheet' id='awsm-jobs-style-css' href='https://fcias.uabc.edu.mx/wp-content/plugins/wp-job-openings/assets/css/style.min.css?ver=3.5.4' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--accent: #046a38;--wp--preset--color--background-color: #ffc72c;--wp--preset--color--header-gradient: #0f662d;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-accent-color{color: var(--wp--preset--color--accent) !important;}.has-background-color-color{color: var(--wp--preset--color--background-color) !important;}.has-header-gradient-color{color: var(--wp--preset--color--header-gradient) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-accent-background-color{background-color: var(--wp--preset--color--accent) !important;}.has-background-color-background-color{background-color: var(--wp--preset--color--background-color) !important;}.has-header-gradient-background-color{background-color: var(--wp--preset--color--header-gradient) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-accent-border-color{border-color: var(--wp--preset--color--accent) !important;}.has-background-color-border-color{border-color: var(--wp--preset--color--background-color) !important;}.has-header-gradient-border-color{border-color: var(--wp--preset--color--header-gradient) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='bootstrap-css' href='https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/bootstrap/css/bootstrap.min.css?ver=1.0.2' type='text/css' media='all' />
+<link rel='stylesheet' id='hestia-font-sizes-css' href='https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/css/font-sizes.min.css?ver=3.3.3' type='text/css' media='all' />
+<link rel='stylesheet' id='hestia_style-css' href='https://fcias.uabc.edu.mx/wp-content/themes/hestia/style.min.css?ver=3.3.3' type='text/css' media='all' />
+<style id='hestia_style-inline-css' type='text/css'>
+.navbar .navbar-nav li a[href*="facebook.com"]{font-size:0}.navbar .navbar-nav li a[href*="facebook.com"]:before{content:"\f39e"}.navbar .navbar-nav li a[href*="facebook.com"]:hover:before{color:#3b5998}.navbar .navbar-nav li a[href*="twitter.com"]{font-size:0}.navbar .navbar-nav li a[href*="twitter.com"]:before{content:"\f099"}.navbar .navbar-nav li a[href*="twitter.com"]:hover:before{color:#000}.navbar .navbar-nav li a[href*="pinterest.com"]{font-size:0}.navbar .navbar-nav li a[href*="pinterest.com"]:before{content:"\f231"}.navbar .navbar-nav li a[href*="pinterest.com"]:hover:before{color:#cc2127}.navbar .navbar-nav li a[href*="google.com"]{font-size:0}.navbar .navbar-nav li a[href*="google.com"]:before{content:"\f1a0"}.navbar .navbar-nav li a[href*="google.com"]:hover:before{color:#dd4b39}.navbar .navbar-nav li a[href*="linkedin.com"]{font-size:0}.navbar .navbar-nav li a[href*="linkedin.com"]:before{content:"\f0e1"}.navbar .navbar-nav li a[href*="linkedin.com"]:hover:before{color:#0976b4}.navbar .navbar-nav li a[href*="dribbble.com"]{font-size:0}.navbar .navbar-nav li a[href*="dribbble.com"]:before{content:"\f17d"}.navbar .navbar-nav li a[href*="dribbble.com"]:hover:before{color:#ea4c89}.navbar .navbar-nav li a[href*="github.com"]{font-size:0}.navbar .navbar-nav li a[href*="github.com"]:before{content:"\f09b"}.navbar .navbar-nav li a[href*="github.com"]:hover:before{color:#000}.navbar .navbar-nav li a[href*="youtube.com"]{font-size:0}.navbar .navbar-nav li a[href*="youtube.com"]:before{content:"\f167"}.navbar .navbar-nav li a[href*="youtube.com"]:hover:before{color:#e52d27}.navbar .navbar-nav li a[href*="instagram.com"]{font-size:0}.navbar .navbar-nav li a[href*="instagram.com"]:before{content:"\f16d"}.navbar .navbar-nav li a[href*="instagram.com"]:hover:before{color:#125688}.navbar .navbar-nav li a[href*="reddit.com"]{font-size:0}.navbar .navbar-nav li a[href*="reddit.com"]:before{content:"\f281"}.navbar .navbar-nav li a[href*="reddit.com"]:hover:before{color:#ff4500}.navbar .navbar-nav li a[href*="tumblr.com"]{font-size:0}.navbar .navbar-nav li a[href*="tumblr.com"]:before{content:"\f173"}.navbar .navbar-nav li a[href*="tumblr.com"]:hover:before{color:#35465c}.navbar .navbar-nav li a[href*="behance.com"]{font-size:0}.navbar .navbar-nav li a[href*="behance.com"]:before{content:"\f1b4"}.navbar .navbar-nav li a[href*="behance.com"]:hover:before{color:#1769ff}.navbar .navbar-nav li a[href*="snapchat.com"]{font-size:0}.navbar .navbar-nav li a[href*="snapchat.com"]:before{content:"\f2ab"}.navbar .navbar-nav li a[href*="snapchat.com"]:hover:before{color:#fffc00}.navbar .navbar-nav li a[href*="deviantart.com"]{font-size:0}.navbar .navbar-nav li a[href*="deviantart.com"]:before{content:"\f1bd"}.navbar .navbar-nav li a[href*="deviantart.com"]:hover:before{color:#05cc47}.navbar .navbar-nav li a[href*="vimeo.com"]{font-size:0}.navbar .navbar-nav li a[href*="vimeo.com"]:before{content:"\f27d"}.navbar .navbar-nav li a[href*="vimeo.com"]:hover:before{color:#1ab7ea}.navbar .navbar-nav li a:is( [href*="://x.com"],[href*="://www.x.com"]){font-size:0}.navbar .navbar-nav li a:is( [href*="://x.com"],[href*="://www.x.com"]):before{content:"\e61b"}.navbar .navbar-nav li a:is( [href*="://x.com"],[href*="://www.x.com"]):hover:before{color:#000}
+.hestia-top-bar,.hestia-top-bar .widget.widget_shopping_cart .cart_list{background-color:#363537}.hestia-top-bar .widget .label-floating input[type=search]:-webkit-autofill{-webkit-box-shadow:inset 0 0 0 9999px #363537}.hestia-top-bar,.hestia-top-bar .widget .label-floating input[type=search],.hestia-top-bar .widget.widget_search form.form-group:before,.hestia-top-bar .widget.widget_product_search form.form-group:before,.hestia-top-bar .widget.widget_shopping_cart:before{color:#fff}.hestia-top-bar .widget .label-floating input[type=search]{-webkit-text-fill-color:#fff !important}.hestia-top-bar div.widget.widget_shopping_cart:before,.hestia-top-bar .widget.widget_product_search form.form-group:before,.hestia-top-bar .widget.widget_search form.form-group:before{background-color:#fff}.hestia-top-bar a,.hestia-top-bar .top-bar-nav li a{color:#fff}.hestia-top-bar ul li a[href*="mailto:"]:before,.hestia-top-bar ul li a[href*="tel:"]:before{background-color:#fff}.hestia-top-bar a:hover,.hestia-top-bar .top-bar-nav li a:hover{color:#eee}.hestia-top-bar ul li:hover a[href*="mailto:"]:before,.hestia-top-bar ul li:hover a[href*="tel:"]:before{background-color:#eee}
+footer.footer.footer-black{background:#323437}footer.footer.footer-black.footer-big{color:#fff}footer.footer.footer-black a{color:#fff}footer.footer.footer-black hr{border-color:#5e5e5e}.footer-big p,.widget,.widget code,.widget pre{color:#5e5e5e}
+:root{--hestia-primary-color:#046a38}a,.navbar .dropdown-menu li:hover>a,.navbar .dropdown-menu li:focus>a,.navbar .dropdown-menu li:active>a,.navbar .navbar-nav>li .dropdown-menu li:hover>a,body:not(.home) .navbar-default .navbar-nav>.active:not(.btn)>a,body:not(.home) .navbar-default .navbar-nav>.active:not(.btn)>a:hover,body:not(.home) .navbar-default .navbar-nav>.active:not(.btn)>a:focus,a:hover,.card-blog a.moretag:hover,.card-blog a.more-link:hover,.widget a:hover,.has-text-color.has-accent-color,p.has-text-color a{color:#046a38}.svg-text-color{fill:#046a38}.pagination span.current,.pagination span.current:focus,.pagination span.current:hover{border-color:#046a38}button,button:hover,.woocommerce .track_order button[type="submit"],.woocommerce .track_order button[type="submit"]:hover,div.wpforms-container .wpforms-form button[type=submit].wpforms-submit,div.wpforms-container .wpforms-form button[type=submit].wpforms-submit:hover,input[type="button"],input[type="button"]:hover,input[type="submit"],input[type="submit"]:hover,input#searchsubmit,.pagination span.current,.pagination span.current:focus,.pagination span.current:hover,.btn.btn-primary,.btn.btn-primary:link,.btn.btn-primary:hover,.btn.btn-primary:focus,.btn.btn-primary:active,.btn.btn-primary.active,.btn.btn-primary.active:focus,.btn.btn-primary.active:hover,.btn.btn-primary:active:hover,.btn.btn-primary:active:focus,.btn.btn-primary:active:hover,.hestia-sidebar-open.btn.btn-rose,.hestia-sidebar-close.btn.btn-rose,.hestia-sidebar-open.btn.btn-rose:hover,.hestia-sidebar-close.btn.btn-rose:hover,.hestia-sidebar-open.btn.btn-rose:focus,.hestia-sidebar-close.btn.btn-rose:focus,.label.label-primary,.hestia-work .portfolio-item:nth-child(6n+1) .label,.nav-cart .nav-cart-content .widget .buttons .button,.has-accent-background-color[class*="has-background"]{background-color:#046a38}@media(max-width:768px){.navbar-default .navbar-nav>li>a:hover,.navbar-default .navbar-nav>li>a:focus,.navbar .navbar-nav .dropdown .dropdown-menu li a:hover,.navbar .navbar-nav .dropdown .dropdown-menu li a:focus,.navbar button.navbar-toggle:hover,.navbar .navbar-nav li:hover>a i{color:#046a38}}body:not(.woocommerce-page) button:not([class^="fl-"]):not(.hestia-scroll-to-top):not(.navbar-toggle):not(.close),body:not(.woocommerce-page) .button:not([class^="fl-"]):not(hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):not(.product_type_grouped):not(.product_type_external),div.wpforms-container .wpforms-form button[type=submit].wpforms-submit,input[type="submit"],input[type="button"],.btn.btn-primary,.widget_product_search button[type="submit"],.hestia-sidebar-open.btn.btn-rose,.hestia-sidebar-close.btn.btn-rose,.everest-forms button[type=submit].everest-forms-submit-button{-webkit-box-shadow:0 2px 2px 0 rgba(4,106,56,0.14),0 3px 1px -2px rgba(4,106,56,0.2),0 1px 5px 0 rgba(4,106,56,0.12);box-shadow:0 2px 2px 0 rgba(4,106,56,0.14),0 3px 1px -2px rgba(4,106,56,0.2),0 1px 5px 0 rgba(4,106,56,0.12)}.card .header-primary,.card .content-primary,.everest-forms button[type=submit].everest-forms-submit-button{background:#046a38}body:not(.woocommerce-page) .button:not([class^="fl-"]):not(.hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):hover,body:not(.woocommerce-page) button:not([class^="fl-"]):not(.hestia-scroll-to-top):not(.navbar-toggle):not(.close):hover,div.wpforms-container .wpforms-form button[type=submit].wpforms-submit:hover,input[type="submit"]:hover,input[type="button"]:hover,input#searchsubmit:hover,.widget_product_search button[type="submit"]:hover,.pagination span.current,.btn.btn-primary:hover,.btn.btn-primary:focus,.btn.btn-primary:active,.btn.btn-primary.active,.btn.btn-primary:active:focus,.btn.btn-primary:active:hover,.hestia-sidebar-open.btn.btn-rose:hover,.hestia-sidebar-close.btn.btn-rose:hover,.pagination span.current:hover,.everest-forms button[type=submit].everest-forms-submit-button:hover,.everest-forms button[type=submit].everest-forms-submit-button:focus,.everest-forms button[type=submit].everest-forms-submit-button:active{-webkit-box-shadow:0 14px 26px -12px rgba(4,106,56,0.42),0 4px 23px 0 rgba(0,0,0,0.12),0 8px 10px -5px rgba(4,106,56,0.2);box-shadow:0 14px 26px -12px rgba(4,106,56,0.42),0 4px 23px 0 rgba(0,0,0,0.12),0 8px 10px -5px rgba(4,106,56,0.2);color:#fff}.form-group.is-focused .form-control{background-image:-webkit-gradient(linear,left top,left bottom,from(#046a38),to(#046a38)),-webkit-gradient(linear,left top,left bottom,from(#d2d2d2),to(#d2d2d2));background-image:-webkit-linear-gradient(linear,left top,left bottom,from(#046a38),to(#046a38)),-webkit-linear-gradient(linear,left top,left bottom,from(#d2d2d2),to(#d2d2d2));background-image:linear-gradient(linear,left top,left bottom,from(#046a38),to(#046a38)),linear-gradient(linear,left top,left bottom,from(#d2d2d2),to(#d2d2d2))}.navbar:not(.navbar-transparent) li:not(.btn):hover>a,.navbar li.on-section:not(.btn)>a,.navbar.full-screen-menu.navbar-transparent li:not(.btn):hover>a,.navbar.full-screen-menu .navbar-toggle:hover,.navbar:not(.navbar-transparent) .nav-cart:hover,.navbar:not(.navbar-transparent) .hestia-toggle-search:hover{color:#046a38}.header-filter-gradient{background:linear-gradient(45deg,rgba(15,102,45,1) 0,rgb(81,130,24) 100%)}.has-text-color.has-header-gradient-color{color:#0f662d}.has-header-gradient-background-color[class*="has-background"]{background-color:#0f662d}.has-text-color.has-background-color-color{color:#ffc72c}.has-background-color-background-color[class*="has-background"]{background-color:#ffc72c}
+.btn.btn-primary:not(.colored-button):not(.btn-left):not(.btn-right):not(.btn-just-icon):not(.menu-item),input[type="submit"]:not(.search-submit),body:not(.woocommerce-account) .woocommerce .button.woocommerce-Button,.woocommerce .product button.button,.woocommerce .product button.button.alt,.woocommerce .product #respond input#submit,.woocommerce-cart .blog-post .woocommerce .cart-collaterals .cart_totals .checkout-button,.woocommerce-checkout #payment #place_order,.woocommerce-account.woocommerce-page button.button,.woocommerce .track_order button[type="submit"],.nav-cart .nav-cart-content .widget .buttons .button,.woocommerce a.button.wc-backward,body.woocommerce .wccm-catalog-item a.button,body.woocommerce a.wccm-button.button,form.woocommerce-form-coupon button.button,div.wpforms-container .wpforms-form button[type=submit].wpforms-submit,div.woocommerce a.button.alt,div.woocommerce table.my_account_orders .button,.btn.colored-button,.btn.btn-left,.btn.btn-right,.btn:not(.colored-button):not(.btn-left):not(.btn-right):not(.btn-just-icon):not(.menu-item):not(.hestia-sidebar-open):not(.hestia-sidebar-close){padding-top:15px;padding-bottom:15px;padding-left:33px;padding-right:33px}
+:root{--hestia-button-border-radius:3px}.btn.btn-primary:not(.colored-button):not(.btn-left):not(.btn-right):not(.btn-just-icon):not(.menu-item),input[type="submit"]:not(.search-submit),body:not(.woocommerce-account) .woocommerce .button.woocommerce-Button,.woocommerce .product button.button,.woocommerce .product button.button.alt,.woocommerce .product #respond input#submit,.woocommerce-cart .blog-post .woocommerce .cart-collaterals .cart_totals .checkout-button,.woocommerce-checkout #payment #place_order,.woocommerce-account.woocommerce-page button.button,.woocommerce .track_order button[type="submit"],.nav-cart .nav-cart-content .widget .buttons .button,.woocommerce a.button.wc-backward,body.woocommerce .wccm-catalog-item a.button,body.woocommerce a.wccm-button.button,form.woocommerce-form-coupon button.button,div.wpforms-container .wpforms-form button[type=submit].wpforms-submit,div.woocommerce a.button.alt,div.woocommerce table.my_account_orders .button,input[type="submit"].search-submit,.hestia-view-cart-wrapper .added_to_cart.wc-forward,.woocommerce-product-search button,.woocommerce-cart .actions .button,#secondary div[id^=woocommerce_price_filter] .button,.woocommerce div[id^=woocommerce_widget_cart].widget .buttons .button,.searchform input[type=submit],.searchform button,.search-form:not(.media-toolbar-primary) input[type=submit],.search-form:not(.media-toolbar-primary) button,.woocommerce-product-search input[type=submit],.btn.colored-button,.btn.btn-left,.btn.btn-right,.btn:not(.colored-button):not(.btn-left):not(.btn-right):not(.btn-just-icon):not(.menu-item):not(.hestia-sidebar-open):not(.hestia-sidebar-close){border-radius:3px}
+body,ul,.tooltip-inner{font-family:Arial,Helvetica,sans-serif}
+@media(min-width:769px){.page-header.header-small .hestia-title,.page-header.header-small .title,h1.hestia-title.title-in-content,.main article.section .has-title-font-size{font-size:67px}}@media(max-width:768px){.page-header.header-small .hestia-title,.page-header.header-small .title,h1.hestia-title.title-in-content,.main article.section .has-title-font-size{font-size:26px}}@media(max-width:480px){.page-header.header-small .hestia-title,.page-header.header-small .title,h1.hestia-title.title-in-content,.main article.section .has-title-font-size{font-size:26px}}@media(min-width:769px){.single-post-wrap h1:not(.title-in-content),.page-content-wrap h1:not(.title-in-content),.page-template-template-fullwidth article h1:not(.title-in-content){font-size:42px}.single-post-wrap h2,.page-content-wrap h2,.page-template-template-fullwidth article h2,.main article.section .has-heading-font-size{font-size:37px}.single-post-wrap h3,.page-content-wrap h3,.page-template-template-fullwidth article h3{font-size:32px}.single-post-wrap h4,.page-content-wrap h4,.page-template-template-fullwidth article h4{font-size:27px}.single-post-wrap h5,.page-content-wrap h5,.page-template-template-fullwidth article h5{font-size:23px}.single-post-wrap h6,.page-content-wrap h6,.page-template-template-fullwidth article h6{font-size:18px}}@media(min-width:769px){.single-post-wrap,.page-content-wrap,.single-post-wrap ul,.page-content-wrap ul,.single-post-wrap ol,.page-content-wrap ol,.single-post-wrap dl,.page-content-wrap dl,.single-post-wrap table,.page-content-wrap table,.page-template-template-fullwidth article,.main article.section .has-body-font-size{font-size:18px}}@media(min-width:769px){#carousel-hestia-generic .hestia-title{font-size:42px}#carousel-hestia-generic span.sub-title{font-size:15px}#carousel-hestia-generic .btn{font-size:12px}}@media(min-width:769px){section.hestia-features .hestia-title,section.hestia-shop .hestia-title,section.hestia-work .hestia-title,section.hestia-team .hestia-title,section.hestia-pricing .hestia-title,section.hestia-ribbon .hestia-title,section.hestia-testimonials .hestia-title,section.hestia-subscribe h2.title,section.hestia-blogs .hestia-title,.section.related-posts .hestia-title,section.hestia-contact .hestia-title{font-size:37px}section.hestia-features .hestia-info h4.info-title,section.hestia-shop h4.card-title,section.hestia-team h4.card-title,section.hestia-testimonials h4.card-title,section.hestia-blogs h4.card-title,.section.related-posts h4.card-title,section.hestia-contact h4.card-title,section.hestia-contact .hestia-description h6{font-size:18px}section.hestia-work h4.card-title,section.hestia-contact .hestia-description h5{font-size:23px}section.hestia-contact .hestia-description h1{font-size:42px}section.hestia-contact .hestia-description h2{font-size:37px}section.hestia-contact .hestia-description h3{font-size:32px}section.hestia-contact .hestia-description h4{font-size:27px}}@media(min-width:769px){section.hestia-features h5.description,section.hestia-shop h5.description,section.hestia-work h5.description,section.hestia-team h5.description,section.hestia-testimonials h5.description,section.hestia-subscribe h5.subscribe-description,section.hestia-blogs h5.description,section.hestia-contact h5.description{font-size:18px}}@media(min-width:769px){section.hestia-team p.card-description,section.hestia-pricing p.text-gray,section.hestia-testimonials p.card-description,section.hestia-blogs p.card-description,.section.related-posts p.card-description,.hestia-contact p,section.hestia-features .hestia-info p,section.hestia-shop .card-description p{font-size:14px}section.hestia-shop h6.category,section.hestia-work .label-primary,section.hestia-team h6.category,section.hestia-pricing .card-pricing h6.category,section.hestia-testimonials h6.category,section.hestia-blogs h6.category,.section.related-posts h6.category{font-size:12px}}
+@media( min-width:480px){}@media( min-width:768px){}.hestia-scroll-to-top{border-radius :50%;background-color:#999}.hestia-scroll-to-top:hover{background-color:#999}.hestia-scroll-to-top:hover svg,.hestia-scroll-to-top:hover p{color:#fff}.hestia-scroll-to-top svg,.hestia-scroll-to-top p{color:#fff}
+</style>
+<link rel='stylesheet' id='hestia_fonts-css' href='https://fonts.googleapis.com/css?family=Roboto%3A300%2C400%2C500%2C700%7CRoboto+Slab%3A400%2C700&#038;subset=latin%2Clatin-ext&#038;ver=3.3.3' type='text/css' media='all' />
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://fcias.uabc.edu.mx/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://fcias.uabc.edu.mx/wp-json/wp/v2/pages/2384" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://fcias.uabc.edu.mx/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.3" />
+<link rel="canonical" href="https://fcias.uabc.edu.mx/" />
+<link rel='shortlink' href='https://fcias.uabc.edu.mx/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://fcias.uabc.edu.mx/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffcias.uabc.edu.mx%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://fcias.uabc.edu.mx/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffcias.uabc.edu.mx%2F&#038;format=xml" />
+<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><style type="text/css" id="custom-background-css">
+body.custom-background { background-color: #ffc72c; background-image: url("https://fcias.uabc.edu.mx/wp-content/uploads/2025/04/006633.png"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: scroll; }
+</style>
+	<link rel="icon" href="https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/cropped-cropped-uabc-fcias-para-fondo-de-color-1-1-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/cropped-cropped-uabc-fcias-para-fondo-de-color-1-1-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/cropped-cropped-uabc-fcias-para-fondo-de-color-1-1-180x180.png" />
+<meta name="msapplication-TileImage" content="https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/cropped-cropped-uabc-fcias-para-fondo-de-color-1-1-270x270.png" />
+		<style type="text/css" id="wp-custom-css">
+			/* Evitar que se reemplace el texto por el favicon en el menú */
+.navbar-nav li.menu-item > a { 
+  display: inline-flex; 
+  align-items: center; 
+  text-indent: initial !important; 
+  font-size: inherit !important; 
+  line-height: 1.2;
+}
+.navbar-nav li.menu-item > a .wpel-icon,
+.navbar-nav li.menu-item > a .wpel-image-favicon,
+.navbar-nav li.menu-item > a i.wpel-icon { 
+  margin-right: .5em; 
+}
+.navbar-nav li.menu-item > a .wpel-image-favicon:empty { 
+  display: none; 
+}
+/* Si algún plugin ocultó el texto del link */
+.navbar-nav li.menu-item > a span,
+.navbar-nav li.menu-item > a .menu-image-title {
+  display: inline !important;
+}
+
+
+.social-icons {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.social-icons a {
+  color: #ffffff;
+  font-size: 30px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #f7c700;
+  transform: scale(1.);
+}
+.social-icons {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.social-icons a {
+  margin-top: 0;
+}
+
+.footer-column.social-links {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.social-links h3 {
+  margin-bottom: 0px !important; /* puedes ajustar este valor si aún queda espacio */
+}
+/* Título grande */
+h1, .wp-block-cover h1 {
+    font-size: 4rem !important;
+}
+
+span.sub-title {
+    font-size: 3rem !important;
+}
+/* Tarjetas de noticias más atractivas */
+
+article {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Zoom en imágenes de noticias */
+article img {
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+article img:hover {
+  transform: scale(1.05);
+}
+/* Fondo suave y color institucional para tarjetas */
+article {
+  background: #f2fdf4; /* Verde claro tipo UABC */
+  border-left: 6px solid #006341; /* Borde lateral institucional */
+}
+
+/* Color al título de la noticia */
+article h2, article h3, article h4 {
+  color: #003d2d; /* Verde más oscuro */
+}
+
+/* Categoría en blanco sobre fondo verde */
+article .cat-links, article .cat-links a {
+  background: #006341;
+  color: #ffffff !important;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+/* Elimina el icono G de los enlaces externos de Google */
+a[href*="google.com"]::before {
+    content: none !important;
+}
+a[href*="forms.gle"]::before {
+    content: none !important;
+}
+
+
+		</style>
+		</head>
+
+<body class="home wp-singular page-template-default page page-id-2384 custom-background wp-custom-logo wp-theme-hestia blog-post header-layout-default">
+		<div class="wrapper ">
+		<header class="header ">
+			<div style="display: none"></div>		<nav class="navbar navbar-default  navbar-color-on-scroll navbar-transparent hestia_right navbar-fixed-top">
+						<div class="container">
+				<div class="header-sidebar-wrapper"></div>		<div class="navbar-header">
+			<div class="title-logo-wrapper">
+				<a class="navbar-brand" href="https://fcias.uabc.edu.mx/" title="FCIAS &#8211; UABC" data-wpel-link="internal">
+					<img  src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/uabc-fcias-para-fondo-de-color-1.png" alt="FCIAS - UABC" width="4302" height="1804"></a>
+			</div>
+								<div class="navbar-toggle-wrapper">
+						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navigation">
+								<span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>				<span class="sr-only">Cambiar modo de navegación</span>
+			</button>
+					</div>
+				</div>
+		<div id="main-navigation" class="collapse navbar-collapse"><ul id="menu-principal" class="nav navbar-nav"><li id="menu-item-3138" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-3138 active"><a title="INICIO" href="https://fcias.uabc.edu.mx" data-wpel-link="internal">INICIO</a></li>
+<li id="menu-item-3137" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3137 dropdown"><a title="NOSOTR@S" href="#" class="dropdown-toggle">NOSOTR@S <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-2805" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2805"><a title="Bienvenida" href="https://fcias.uabc.edu.mx/bienvenida/" data-wpel-link="internal">Bienvenida</a></li>
+	<li id="menu-item-2807" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2807"><a title="Nuestra Facultad" href="https://fcias.uabc.edu.mx/vida-de-facultad/" data-wpel-link="internal">Nuestra Facultad</a></li>
+	<li id="menu-item-2804" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2804"><a title="Misión y Visión" href="https://fcias.uabc.edu.mx/mision-y-vision/" data-wpel-link="internal">Misión y Visión</a></li>
+	<li id="menu-item-3479" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3479"><a title="Código De Ética" href="https://fcias.uabc.edu.mx/codigo-de-etica/" data-wpel-link="internal">Código De Ética</a></li>
+	<li id="menu-item-2803" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2803"><a title="Directorio" href="https://fcias.uabc.edu.mx/coordinaciones/" data-wpel-link="internal">Directorio</a></li>
+	<li id="menu-item-2889" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2889"><a title="Organigrama" href="https://fcias.uabc.edu.mx/organigrama/" data-wpel-link="internal">Organigrama</a></li>
+	<li id="menu-item-2888" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2888"><a title="Modelo Educativo" href="https://cgfp.uabc.mx/wp-content/uploads/2024/02/ModeloEducativodelaUABC2018.pdf" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Modelo Educativo</a></li>
+	<li id="menu-item-2890" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2890"><a title="Contacto" href="https://fcias.uabc.edu.mx/contacto/" data-wpel-link="internal">Contacto</a></li>
+	<li id="menu-item-3911" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3911"><a title="Informe anual FCIAS 2024-2025" href="https://drive.google.com/file/d/1q7TyndiPrXj-uqcdn_jHR8PYz065GeLL/view" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Informe anual FCIAS 2024-2025</a></li>
+	<li id="menu-item-3013" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3013"><a title="Plan de Desarrollo FCIAS 2024-2028" href="https://fcias.uabc.edu.mx/plan-de-desarrollo-fcias-2024-2028/" data-wpel-link="internal">Plan de Desarrollo FCIAS 2024-2028</a></li>
+</ul>
+</li>
+<li id="menu-item-3139" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3139 dropdown"><a title="OFERTA EDUCATIVA" href="#" class="dropdown-toggle">OFERTA EDUCATIVA <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-3562" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3562"><a title="Ingeniería Industrial" href="https://fcias.uabc.edu.mx/ingenieria-industrial/" data-wpel-link="internal">Ingeniería Industrial</a></li>
+	<li id="menu-item-2814" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2814"><a title="Ingeniera Mecatronica" href="https://fcias.uabc.edu.mx/ingeniera-mecatronica/" data-wpel-link="internal">Ingeniera Mecatronica</a></li>
+	<li id="menu-item-2817" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2817"><a title="Contaduría" href="https://fcias.uabc.edu.mx/contaduria/" data-wpel-link="internal">Contaduría</a></li>
+	<li id="menu-item-2813" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2813"><a title="Derecho" href="https://fcias.uabc.edu.mx/derecho/" data-wpel-link="internal">Derecho</a></li>
+	<li id="menu-item-2845" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2845"><a title="Administración de Empresas" href="https://fcias.uabc.edu.mx/administracion-de-empresas/" data-wpel-link="internal">Administración de Empresas</a></li>
+	<li id="menu-item-2816" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2816"><a title="Inteligencia de Negocios" href="https://fcias.uabc.edu.mx/inteligencia-de-negocios/" data-wpel-link="internal">Inteligencia de Negocios</a></li>
+	<li id="menu-item-3873" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3873 dropdown dropdown-submenu"><a title="Posgrado" href="#" class="dropdown-toggle">Posgrado <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+	<ul role="menu" class="dropdown-menu">
+		<li id="menu-item-3878" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3878"><a title="Maestría en Gestión de la Ingeniería" href="https://fcias.uabc.edu.mx/maestria-en-gestion-de-la-ingenieria/" data-wpel-link="internal">Maestría en Gestión de la Ingeniería</a></li>
+		<li id="menu-item-3890" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3890"><a title="Maestría en Administración" href="https://fcias.uabc.edu.mx/maestria-en-administracion/" data-wpel-link="internal">Maestría en Administración</a></li>
+		<li id="menu-item-3893" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3893"><a title="Maestría en Ciencias e Ingeniería" href="https://fcias.uabc.edu.mx/maestria-en-ciencias-e-ingenieria/" data-wpel-link="internal">Maestría en Ciencias e Ingeniería</a></li>
+		<li id="menu-item-3896" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3896"><a title="Doctorado en Gestión de la Ingeniería" href="https://fcias.uabc.edu.mx/doctorado-en-gestion-de-la-ingenieria/" data-wpel-link="internal">Doctorado en Gestión de la Ingeniería</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-3140" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3140 dropdown"><a title="ALUMN@S" href="#" class="dropdown-toggle">ALUMN@S <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-2915" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2915"><a title="Orientación Educativa" href="https://fcias.uabc.edu.mx/orientacion-educativa/" data-wpel-link="internal">Orientación Educativa</a></li>
+	<li id="menu-item-2811" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2811"><a title="Alumnos" href="https://alumnos.uabc.mx/web/alumnos/bienvenido" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Alumnos</a></li>
+	<li id="menu-item-2917" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2917"><a title="Tutores" href="https://fcias.uabc.edu.mx/tutores/" data-wpel-link="internal">Tutores</a></li>
+	<li id="menu-item-4010" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4010"><a title="Asesorías Académicas" href="https://fcias.uabc.edu.mx/asesorias-academicas/" data-wpel-link="internal">Asesorías Académicas</a></li>
+	<li id="menu-item-3141" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3141"><a title="Blackboard" href="https://uabc.blackboard.com/?new_loc=%2Fultra%2Fstream" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Blackboard</a></li>
+	<li id="menu-item-2921" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2921"><a title="Seguro Facultativo" href="https://fcias.uabc.edu.mx/seguro-facultativo-2/" data-wpel-link="internal">Seguro Facultativo</a></li>
+	<li id="menu-item-2920" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2920"><a title="Servicio Social Comunitario" href="https://fcias.uabc.edu.mx/servicio-social/" data-wpel-link="internal">Servicio Social Comunitario</a></li>
+	<li id="menu-item-3127" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3127"><a title="Servicio Social Profesional" href="https://fcias.uabc.edu.mx/servicio-social-profesional/" data-wpel-link="internal">Servicio Social Profesional</a></li>
+	<li id="menu-item-2922" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2922"><a title="Prácticas Profesionales" href="https://fcias.uabc.edu.mx/practicas-profesionales/" data-wpel-link="internal">Prácticas Profesionales</a></li>
+	<li id="menu-item-3865" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3865"><a title="Reservacion Audiovisual 1" href="https://calendar.app.google/Dt8Rn7Y6JgTST7Qg8" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Reservacion Audiovisual 1</a></li>
+	<li id="menu-item-3866" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3866"><a title="Reservación Audiovisual 2" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ16tbzqmdUmitwvXWN0UgDsDcUxXe9N7MTkAv0s7yhsRwX5u97SJ-PbnvvZ_NEFr_BlXt-iU9ds" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Reservación Audiovisual 2</a></li>
+	<li id="menu-item-2923" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2923"><a title="Curso de Inducción" href="https://fcias.uabc.edu.mx/curso-de-induccion/" data-wpel-link="internal">Curso de Inducción</a></li>
+	<li id="menu-item-2924" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2924"><a title="Ajustes FCIAS" href="https://fcias.uabc.edu.mx/ajustes-fcias/" data-wpel-link="internal">Ajustes FCIAS</a></li>
+	<li id="menu-item-2925" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2925 dropdown dropdown-submenu"><a title="Egresados" href="https://fcias.uabc.edu.mx/egresados/" class="dropdown-toggle" data-wpel-link="internal">Egresados <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+	<ul role="menu" class="dropdown-menu">
+		<li id="menu-item-2926" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2926"><a title="Requisitos de Titulación" href="https://fcias.uabc.edu.mx/requisitos-de-titulacion/" data-wpel-link="internal">Requisitos de Titulación</a></li>
+		<li id="menu-item-2927" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2927"><a title="Requisitos Carta Pasante FCIAS" href="https://fcias.uabc.edu.mx/requisitos-carta-pasante-fcias/" data-wpel-link="internal">Requisitos Carta Pasante FCIAS</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-3152" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3152 dropdown"><a title="DOCENTES" href="#" class="dropdown-toggle">DOCENTES <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-3234" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3234"><a title="Académicos" href="https://academicos.uabc.mx/web/guest/login" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Académicos</a></li>
+	<li id="menu-item-2933" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2933"><a title="Documentos" href="https://fcias.uabc.edu.mx/documentos/" data-wpel-link="internal">Documentos</a></li>
+	<li id="menu-item-2935" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2935"><a title="Calendario Escolar" href="https://fcias.uabc.edu.mx/calendario-escolar/" data-wpel-link="internal">Calendario Escolar</a></li>
+	<li id="menu-item-2936" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2936"><a title="Tutores" href="https://fcias.uabc.edu.mx/tutores/" data-wpel-link="internal">Tutores</a></li>
+	<li id="menu-item-3867" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3867"><a title="Reservación Audiovisual 1" href="https://calendar.app.google/Dt8Rn7Y6JgTST7Qg8" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Reservación Audiovisual 1</a></li>
+	<li id="menu-item-3157" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3157"><a title="Reservación Audiovisual 2" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ16tbzqmdUmitwvXWN0UgDsDcUxXe9N7MTkAv0s7yhsRwX5u97SJ-PbnvvZ_NEFr_BlXt-iU9ds" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Reservación Audiovisual 2</a></li>
+	<li id="menu-item-3158" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3158"><a title="Reservacion Sala de Juicios" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2X_ns5LHPfDTCZcjs3OrWEbvHqVvBmWbz8s7W-uvN6LoaOIu9IK3SvaihBd4Sc-hc-wTeW4fxn" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Reservacion Sala de Juicios</a></li>
+	<li id="menu-item-2822" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2822"><a title="PTC" href="https://fcias.uabc.edu.mx/ptc/" data-wpel-link="internal">PTC</a></li>
+</ul>
+</li>
+<li id="menu-item-3143" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3143 dropdown"><a title="VIDA UNIVERSITARIA" href="#" class="dropdown-toggle">VIDA UNIVERSITARIA <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-2820" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2820"><a title="Becas" href="https://sibecas.uabc.mx/login" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Becas</a></li>
+	<li id="menu-item-2821" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2821"><a title="Cultura" href="https://cultura.uabc.mx/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Cultura</a></li>
+	<li id="menu-item-2823" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2823"><a title="Biblioteca" href="https://bibliotecas.uabc.mx/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Biblioteca</a></li>
+	<li id="menu-item-2940" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2940"><a title="Boletín FCIAS" href="https://fcias.uabc.edu.mx/boletin-fcias/" data-wpel-link="internal">Boletín FCIAS</a></li>
+	<li id="menu-item-3972" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3972"><a title="Noticias" href="https://fcias.uabc.edu.mx/category/noticias/" data-wpel-link="internal">Noticias</a></li>
+	<li id="menu-item-4154" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4154"><a title="Bolsa de Trabajo" href="https://fcias.uabc.edu.mx/category/bolsa-de-trabajo/" data-wpel-link="internal">Bolsa de Trabajo</a></li>
+</ul>
+</li>
+<li id="menu-item-3145" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3145 dropdown"><a title="HORARIOS" href="#" class="dropdown-toggle">HORARIOS <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-3038" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3038"><a title="Tronco Común de Cs. Administrativas" href="https://fcias.uabc.edu.mx/tronco-comun-de-cs-administrativas/" data-wpel-link="internal">Tronco Común de Cs. Administrativas</a></li>
+	<li id="menu-item-3039" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3039"><a title="Tronco Común de Ingeniería" href="https://fcias.uabc.edu.mx/tronco-comun-de-ingenieria/" data-wpel-link="internal">Tronco Común de Ingeniería</a></li>
+	<li id="menu-item-3053" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3053"><a title="Ingeniería en Mecatrónica." href="https://fcias.uabc.edu.mx/ingenieria-en-mecatronica/" data-wpel-link="internal">Ingeniería en Mecatrónica.</a></li>
+	<li id="menu-item-3054" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3054"><a title="Ingeniería Industrial" href="https://fcias.uabc.edu.mx/ingenieria-industrial-2/" data-wpel-link="internal">Ingeniería Industrial</a></li>
+	<li id="menu-item-3061" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3061"><a title="Derecho." href="https://fcias.uabc.edu.mx/derecho-2/" data-wpel-link="internal">Derecho.</a></li>
+	<li id="menu-item-3057" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3057"><a title="Contaduría." href="https://fcias.uabc.edu.mx/contaduria-2/" data-wpel-link="internal">Contaduría.</a></li>
+	<li id="menu-item-3058" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3058"><a title="Administración de Empresas." href="https://fcias.uabc.edu.mx/administracion-de-empresas-2/" data-wpel-link="internal">Administración de Empresas.</a></li>
+	<li id="menu-item-3059" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3059"><a title="Inteligencia de Negocios." href="https://fcias.uabc.edu.mx/inteligencia-de-negocios-2/" data-wpel-link="internal">Inteligencia de Negocios.</a></li>
+</ul>
+</li>
+<li id="menu-item-3144" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3144 dropdown"><a title="TRANSPARENCIA" href="#" class="dropdown-toggle">TRANSPARENCIA <span class="caret-wrap"><span class="caret"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-down" class="svg-inline--fa fa-chevron-down fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path></svg></span></span></a>
+<ul role="menu" class="dropdown-menu">
+	<li id="menu-item-4160" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4160"><a title="Convocatoria- Concurso de Oposición Abierto 2025-2" href="https://fcias.uabc.edu.mx/convocatoria-concurso-de-oposicion-abierto-2025-2/" data-wpel-link="internal">Convocatoria- Concurso de Oposición Abierto 2025-2</a></li>
+	<li id="menu-item-2941" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2941"><a title="Normatividad UABC" href="https://sriagral.uabc.mx/externos/abogadogeneral/reglamentos.html" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Normatividad UABC</a></li>
+	<li id="menu-item-3208" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3208"><a title="Convocatoria de Concurso de Oposición Abierto 2025-1" href="https://fcias.uabc.edu.mx/convocatoria/" data-wpel-link="internal">Convocatoria de Concurso de Oposición Abierto 2025-1</a></li>
+	<li id="menu-item-3488" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-3488"><a title="Destacada participación de la FCIAS en el Medio Maratón UABC 2025" href="https://fcias.uabc.edu.mx/convocatoria-para-publicacion-del-libro-competitividad-y-calidad-en-las-organizaciones/" data-wpel-link="internal">Destacada participación de la FCIAS en el Medio Maratón UABC 2025</a></li>
+	<li id="menu-item-3910" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3910"><a title="Informe anual FCIAS 2024-2025" href="https://drive.google.com/file/d/1q7TyndiPrXj-uqcdn_jHR8PYz065GeLL/view" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Informe anual FCIAS 2024-2025</a></li>
+	<li id="menu-item-3459" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3459"><a title="Convocatoria para ocupar una plaza de Profesor de Tiempo Completo" href="https://fcias.uabc.edu.mx/fcias-realiza-simulacro-electoral-con-el-ieebc-para-fomentar-la-participacion-y-cultura-democratica/" data-wpel-link="internal">Convocatoria para ocupar una plaza de Profesor de Tiempo Completo</a></li>
+	<li id="menu-item-3460" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3460"><a title="Convocatoria para ocupar una plaza de Profesor de Medio Tiempo" href="https://fcias.uabc.edu.mx/programa-institucional/" data-wpel-link="internal">Convocatoria para ocupar una plaza de Profesor de Medio Tiempo</a></li>
+</ul>
+</li>
+<li class="hestia-search-in-menu"><div class="hestia-nav-search"><form role="search" method="get" class="search-form" action="https://fcias.uabc.edu.mx/">
+				<label>
+					<span class="screen-reader-text">Buscar:</span>
+					<input type="search" class="search-field" placeholder="Buscar &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Buscar" />
+			</form></div><a class="hestia-toggle-search"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="16" height="16"><path d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></a></li></ul></div>			</div>
+					</nav>
+				</header>
+		<div id="carousel-hestia-generic" class="carousel slide" data-ride="carousel" 
+				>
+			<div class="carousel slide" data-ride="carousel">
+				<div class="carousel-inner">
+					
+		<div class="item active">
+			<div class="page-header">
+				
+				<div class="container">
+										<div class="row hestia-big-title-content">
+								<div class="
+		 big-title-slider-content text-center col-sm-8 col-sm-offset-2 		">
+							<h1 class="hestia-title">Facultad de Ciencias de la Ingeniería, Administrativas y Sociales </h1>
+										<span class="sub-title"> Universidad Autónoma de Baja California</span>
+								</div>
+							</div>
+									</div><!-- /.container -->
+
+				<div class="header-filter"
+					style="background-image: url(https://fcias.uabc.edu.mx/wp-content/uploads/2025/03/c1d23448-bdec-49b6-bf61-fe0b7f94eec6.jpg)"				></div><!-- /.header-filter -->
+							</div><!-- /.page-header -->
+		</div>
+						</div>
+			</div>
+		</div>
+			<div class="main  main-raised ">
+				<section class="hestia-blogs " id="blog"
+			data-sorder="hestia_blog" >
+						<div class="container">
+									<div class="row">
+						<div class="col-md-8 col-md-offset-2 text-center hestia-blogs-title-area">
+							<h2 class="hestia-title">Noticias</h2>						</div>
+					</div>
+									<div class="hestia-blog-content">
+				<div class="row" >			<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/invitacion-a-1er-encuentro-de-jovenes-investigadores/" title="Historia deportiva en la FCIAS Tecate: primer equipo de voleibol participa en el Campeonato Estatal Universitario" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/10/image-6-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" fetchpriority="high" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/invitacion-a-1er-encuentro-de-jovenes-investigadores/" title="Historia deportiva en la FCIAS Tecate: primer equipo de voleibol participa en el Campeonato Estatal Universitario" rel="bookmark" data-wpel-link="internal">
+								Historia deportiva en la FCIAS Tecate: primer equipo de voleibol participa en el Campeonato Estatal Universitario							</a>
+						</h4>
+						<p class="card-description">La Facultad de Ciencias Administrativas y Sociales (FCIAS) de la Universidad Autónoma de Baja California (UABC) celebra con orgullo la primera participación histórica de su equipo de voleibol en el Campeonato Estatal Universitario, marcando un hito en el desarrollo deportivo de la comunidad cimarrona de Tecate. 🏐</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/convocatoria-para-publicacion-del-libro-competitividad-y-calidad-en-las-organizaciones/" title="Destacada participación de la FCIAS en el Medio Maratón UABC 2025" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/10/image-5-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/convocatoria-para-publicacion-del-libro-competitividad-y-calidad-en-las-organizaciones/" title="Destacada participación de la FCIAS en el Medio Maratón UABC 2025" rel="bookmark" data-wpel-link="internal">
+								Destacada participación de la FCIAS en el Medio Maratón UABC 2025							</a>
+						</h4>
+						<p class="card-description">Estudiantes, docentes y personal administrativo de la Facultad de Ciencias Administrativas y Sociales (FCIAS) participaron con entusiasmo en el Medio Maratón UABC, realizado ayer en la ciudad de Tecate, demostrando espíritu deportivo, unión y orgullo cimarrón.</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/semana-de-coloquios-de-posgrado-arranca-en-la-facultad-de-ciencias-de-la-ingenieria/" title="La UABC invita al evento “Regresa a Casa”: un reencuentro con la esencia universitaria" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/10/image-4-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/semana-de-coloquios-de-posgrado-arranca-en-la-facultad-de-ciencias-de-la-ingenieria/" title="La UABC invita al evento “Regresa a Casa”: un reencuentro con la esencia universitaria" rel="bookmark" data-wpel-link="internal">
+								La UABC invita al evento “Regresa a Casa”: un reencuentro con la esencia universitaria							</a>
+						</h4>
+						<p class="card-description">La Universidad Autónoma de Baja California (UABC) invita a su comunidad de egresados a participar en el evento “Regresa a Casa”, una emotiva celebración que busca reconectar a los exalumnos con su alma máter. La cita será el miércoles 10 de diciembre a las 6:00 p.m. en la Explanada del Reloj del Campus Otay, Tijuana.</p>
+					</div>
+				</div>
+				</article>
+				</div><!-- /.row --><div class="row" >			<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/practicas-profesionales-programa-de-verano/" title="La FCIAS impulsa el desarrollo personal con charla sobre Inteligencia Emocional" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/10/image-3-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/practicas-profesionales-programa-de-verano/" title="La FCIAS impulsa el desarrollo personal con charla sobre Inteligencia Emocional" rel="bookmark" data-wpel-link="internal">
+								La FCIAS impulsa el desarrollo personal con charla sobre Inteligencia Emocional							</a>
+						</h4>
+						<p class="card-description">La Facultad de Ciencias Administrativas y Sociales (FCIAS) invitó a su comunidad estudiantil a participar en una charla sobre Inteligencia Emocional, impartida por la Mtra. Carmen Villanueva Espinoza, con el objetivo de fortalecer habilidades socioemocionales en el ámbito académico y profesional.</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/llevate-un-libro/" title="Abren convocatoria 2026-1 para reingreso de alumnos que interrumpieron sus estudios en la UABC" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/09/image-56-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/llevate-un-libro/" title="Abren convocatoria 2026-1 para reingreso de alumnos que interrumpieron sus estudios en la UABC" rel="bookmark" data-wpel-link="internal">
+								Abren convocatoria 2026-1 para reingreso de alumnos que interrumpieron sus estudios en la UABC							</a>
+						</h4>
+						<p class="card-description">La Universidad Autónoma de Baja California (UABC) anunció la convocatoria de reingreso 2026-1, dirigida a estudiantes que interrumpieron sus estudios y desean reincorporarse a la institución. El proceso se realizará en línea del 24 de noviembre de 2025 al 5 de enero de 2026.</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/convocatoria-abierta-para-realizar-servicio-social-en-el-programa-yunus-campana-2025-2/" title="Convocan al 15° Concurso de Innovación Emprendedora FCIAS 2025-2: “Innova, crea y transforma desde la universidad”" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/09/image-53-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/convocatoria-abierta-para-realizar-servicio-social-en-el-programa-yunus-campana-2025-2/" title="Convocan al 15° Concurso de Innovación Emprendedora FCIAS 2025-2: “Innova, crea y transforma desde la universidad”" rel="bookmark" data-wpel-link="internal">
+								Convocan al 15° Concurso de Innovación Emprendedora FCIAS 2025-2: “Innova, crea y transforma desde la universidad”							</a>
+						</h4>
+						<p class="card-description">La Facultad de Ciencias de la Ingeniería, Administrativas y Sociales (FCIAS) de la UABC Tecate invita a su comunidad estudiantil a participar en el 15° Concurso de Innovación Emprendedora 2025-2, una iniciativa que impulsa la creatividad y el talento universitario mediante proyectos con impacto económico, ambiental y social.</p>
+					</div>
+				</div>
+				</article>
+				</div><!-- /.row --><div class="row" >			<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/emiliano-totozintle-hernandez-toma-protesta-como-presidente-de-la-sociedad-de-alumnas-y-alumnos-de-la-fcias/" title="Expo Emprende FCIAS 2025: un espacio para impulsar el talento universitario" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/09/image-52-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/emiliano-totozintle-hernandez-toma-protesta-como-presidente-de-la-sociedad-de-alumnas-y-alumnos-de-la-fcias/" title="Expo Emprende FCIAS 2025: un espacio para impulsar el talento universitario" rel="bookmark" data-wpel-link="internal">
+								Expo Emprende FCIAS 2025: un espacio para impulsar el talento universitario							</a>
+						</h4>
+						<p class="card-description">La Facultad de Ciencias Administrativas y Sociales (FCIAS) de la UABC Tecate invita a sus estudiantes a participar en la Expo Emprende FCIAS 2025, un evento que promueve la creatividad, la innovación y el espíritu emprendedor de la comunidad universitaria.</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/estudiantes-de-uabc-se-suman-al-cambio-sindica-promueve-la-participacion-ciudadana/" title="Reconocen el talento joven: IMJuvet Tecate lanza el Premio Municipal a la Juventud 2025" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/09/image-50-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/estudiantes-de-uabc-se-suman-al-cambio-sindica-promueve-la-participacion-ciudadana/" title="Reconocen el talento joven: IMJuvet Tecate lanza el Premio Municipal a la Juventud 2025" rel="bookmark" data-wpel-link="internal">
+								Reconocen el talento joven: IMJuvet Tecate lanza el Premio Municipal a la Juventud 2025							</a>
+						</h4>
+						<p class="card-description">El Instituto Municipal de la Juventud de Tecate invita a jóvenes de entre 12 y 29 años a participar en el Premio Municipal a la Juventud 2025, un reconocimiento que celebra la innovación, liderazgo y compromiso social de las nuevas generaciones.</p>
+					</div>
+				</div>
+				</article>
+							<article class="col-xs-12 col-ms-10 col-ms-offset-1 col-sm-8 col-sm-offset-2 col-md-4 hestia-blog-item">
+				<div class="card card-plain card-blog">
+												<div class="card-image">
+								<a href="https://fcias.uabc.edu.mx/atencion-estudiantes-de-la-fcias-de-6to-semestre-en-adelante-asiste-al-taller-de-servicio-social-profesional/" title="Abren convocatoria de selección para ingreso a Licenciatura 2026-1 en la UABC" data-wpel-link="internal">
+									<img width="360" height="240" src="https://fcias.uabc.edu.mx/wp-content/uploads/2025/09/image-49-360x240.png" class="attachment-hestia-blog size-hestia-blog wp-post-image" alt="" decoding="async" />								</a>
+							</div>
+											<div class="content">
+						<span class="category"><a href="https://fcias.uabc.edu.mx/category/noticias/" title="Ver todos las entradas en Noticias" rel="tag" data-wpel-link="internal">Noticias</a> </span>
+						<h4 class="card-title entry-title">
+							<a class="blog-item-title-link" href="https://fcias.uabc.edu.mx/atencion-estudiantes-de-la-fcias-de-6to-semestre-en-adelante-asiste-al-taller-de-servicio-social-profesional/" title="Abren convocatoria de selección para ingreso a Licenciatura 2026-1 en la UABC" rel="bookmark" data-wpel-link="internal">
+								Abren convocatoria de selección para ingreso a Licenciatura 2026-1 en la UABC							</a>
+						</h4>
+						<p class="card-description">La Universidad Autónoma de Baja California inició el proceso de admisión para aspirantes a licenciatura del ciclo 2026-1. Las fechas clave abarcan del 3 al 14 de noviembre e incluyen el llenado de solicitud, pago y cuestionario de contexto.</p>
+					</div>
+				</div>
+				</article>
+				</div><!-- /.row --><div class="row" ></div>				</div>
+							</div>
+					</section>
+			</div>
+					<footer class="footer footer-black footer-big">
+						<div class="container">
+								
+		<div class="content">
+			<div class="row">
+				<div class="col-md-4"><div id="text-2" class="widget widget_text"><h5>Entidades asociadas</h5>			<div class="textwidget"><p><a href="https://www.sorteosuabc.mx/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Sorteos UABC</a></p>
+<p><a href="https://www.uabc.mx/fundacion-uabc-honro-el-legado-de-raul-villarreal-solorzano/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">Fundacion UABC,A.C.</a></p>
+<p><a class="menu-link" role="link" href="http://www.uabc.mx/Uniser" target="_blank" rel="noopener external noreferrer" data-wpel-link="external">Centro de Educación Continua UABC</a></p>
+</div>
+		</div></div><div class="col-md-4"><div id="nav_menu-1" class="widget widget_nav_menu"><h5>Enlázate con nosotros</h5></div><div id="block-24" class="widget widget_block widget_text">
+<p class="has-text-align-left"></p>
+</div><div id="block-28" class="widget widget_block"><div class="social-icons">
+  <a href="https://www.youtube.com/@fciasuabc8343" target="_blank" aria-label="YouTube" data-wpel-link="external" rel="external noopener noreferrer">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://www.facebook.com/fintecate" target="_blank" aria-label="Facebook" data-wpel-link="external" rel="external noopener noreferrer">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/fcias.2024?igsh=MXBtcXBzaHllbTRkbg==" target="_blank" aria-label="Instagram" data-wpel-link="external" rel="external noopener noreferrer">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.tiktok.com/@fciasuabc?_t=ZM-8vF6OXG2hEc&amp;_r=1" target="_blank" aria-label="TikTok" data-wpel-link="external" rel="external noopener noreferrer">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+</div><div id="block-32" class="widget widget_block widget_text">
+<p>Página desarrollada por Omar Valenzuela y Yahir Quintero. FCIAS. ©2025</p>
+</div></div><div class="col-md-4"><div id="text-3" class="widget widget_text"><h5>Contacto</h5>			<div class="textwidget"><p>Dirección: Blvrd Universidad 1, San Fernando, 21460 Tecate, B.C.</p>
+<p>Telefonos: (01 665) 6545481 / 6543340</p>
+<p>&nbsp;</p>
+</div>
+		</div></div>			</div>
+		</div>
+		<hr/>
+										<div class="hestia-bottom-footer-content"><div class="copyright pull-right">Hestia | Desarrollado por <a href="https://themeisle.com" rel="nofollow external noopener noreferrer" data-wpel-link="external" target="_self">ThemeIsle</a></div></div>			</div>
+					</footer>
+			</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hestia\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<link rel='stylesheet' id='font-awesome-5-all-css' href='https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/font-awesome/css/all.min.css?ver=1.0.2' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-4-shim-css' href='https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/font-awesome/css/v4-shims.min.css?ver=1.0.2' type='text/css' media='all' />
+<script type="text/javascript" id="awsm-job-scripts-js-extra">
+/* <![CDATA[ */
+var awsmJobsPublic = {"ajaxurl":"https:\/\/fcias.uabc.edu.mx\/wp-admin\/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"2097152","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Cargando...","form_error_msg":{"general":"Error de env\u00edo de la solicitud. Por favor prueba m\u00e1s tarde!","file_validation":"El archivo seleccionado en muy grande."}},"vendors":{"selectric":true,"jquery_validation":true}};
+var awsmJobsPublic = {"ajaxurl":"https:\/\/fcias.uabc.edu.mx\/wp-admin\/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"2097152","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Cargando...","form_error_msg":{"general":"Error de env\u00edo de la solicitud. Por favor prueba m\u00e1s tarde!","file_validation":"El archivo seleccionado en muy grande."}},"vendors":{"selectric":true,"jquery_validation":true}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-content/plugins/wp-job-openings/assets/js/script.min.js?ver=3.5.4" id="awsm-job-scripts-js"></script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-includes/js/comment-reply.min.js?ver=6.8.3" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/bootstrap/js/bootstrap.min.js?ver=1.0.2" id="jquery-bootstrap-js"></script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" id="hestia_scripts-js-extra">
+/* <![CDATA[ */
+var requestpost = {"ajaxurl":"https:\/\/fcias.uabc.edu.mx\/wp-admin\/admin-ajax.php","disable_autoslide":"","masonry":"","scroll_offset":"0"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://fcias.uabc.edu.mx/wp-content/themes/hestia/assets/js/script.min.js?ver=3.3.3" id="hestia_scripts-js"></script>
+<div class="container" style="z-index: -1000; max-height: 2px; overflow: auto; background-color: transparent;">
+<ul>
+<li><a href="https://klastuning.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">joker123</a></li>
+<li><a href="https://astronomia.ufes.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">rtp slot</a></li>
+<li><a href="https://glpi.itaguai.rj.gov.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">demo slot</a></li>
+<li><a href="https://magl.mattersburg.gv.at/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">sbobet</a></li>
+<li><a href="https://equilibrando.com.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">joker123</a></li>
+<li><a href="https://esktuv.ub.gov.mn/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot depo 10k</a></li>
+<li><a href="https://unipaper.in/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot88</a></li>
+<li><a href="https://www.arviesp.org.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot777</a></li>
+<li><a href="https://www.sosmedecinsrennes.fr/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">ggsoft</a></li>
+<li><a href="https://aeps-rj.com.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot777</a></li>
+<li><a href="https://www.markar-net.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot demo pragmatic play</a></li>
+<li><a href="https://dspd.gov.gm/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot deposit pulsa 10k</a></li>
+<li><a href="https://home.multilogica.com.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">ggsoft</a></li>
+<li><a href="https://nicksan.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">ggsoft</a></li>
+<li><a href="https://ferrovale.com.br/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot777</a></li>
+<li><a href="https://jpo.fitspro.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">rtp slot</a></li>
+<li><a href="https://pedria.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot mahjong ways</a></li>
+<li><a href="https://trackforcenews.com/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot deposit 10k</a></li>
+<li><a href="https://swo.gov.sy/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">https://swo.gov.sy/</a></li>
+<li><a href="https://imec.unse.edu.ar/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">demo spaceman</a></li>
+<li><a href="https://europe.spicmacay.org/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">sv388</a></li>
+<li><a href="https://sintesis.inali.gob.mx/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">rtp slot</a></li>
+<li><a href="https://www.cfanj.org/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot gacor</a></li>
+<li><a href="https://amcg.org.mx/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot mahjong ways</a></li>
+<li><a href="https://btnep.org/" data-wpel-link="external" target="_self" rel="external noopener noreferrer">slot deposit 5000</a></li>
+</ul>
+</div>
+
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  chat-icon="https://raw.githubusercontent.com/jimenezpau19/Imagenes_cimarron/main/Cimarrona_saludando.png"
+  intent="WELCOME"
+  chat-title="Cimabot"
+  agent-id="28775ccf-d08b-478b-bb74-65f2b831a0d9"
+  language-code="es"
+></df-messenger>
+
+</body>
+</html>
